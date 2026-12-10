@@ -7,7 +7,7 @@
 |---|---|
 | 역할 | Spring Boot 파트장 |
 | 기간 | 2025.09 ~ 2025.12 |
-| 진행 | 매주 1회 오프라인 스터디, 스터디원 3명 |
+| 진행 | 매주 1회 오프라인 스터디, 총 4명 (파트장 1명 + 스터디원 3명) |
 | 학습 노트 | [Spring Boot Study Notes](https://github.com/seohyun27/umc-study-note) |
 
 <br/>
